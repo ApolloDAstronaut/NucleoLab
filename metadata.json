@@ -1,0 +1,5 @@
+{
+  "name": "Copy of NucleoLab: Fusion Reactor",
+  "description": "An interactive physics simulation for secondary school students to explore nuclear fusion. Adjust temperature and density to trigger fusion reactions between Deuterium and Tritium isotopes.",
+  "requestFramePermissions": []
+}
